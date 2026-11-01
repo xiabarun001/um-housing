@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-10-10T04:34:02.323Z",
-  "generated_myt": "2026-10-10 12:34",
+  "generated_at": "2026-11-01T10:03:49.908Z",
+  "generated_myt": "2026-11-01 18:03",
   "condos": 25,
   "regions": 3,
   "market": {
     "updated_myt": "2026-10-10 11:50",
-    "age_hours": 1,
+    "age_hours": 534,
     "condos_with_price": 25,
     "last_run_ok": false,
     "last_run_errors": 1,
@@ -18,16 +18,39 @@
   },
   "profile": {
     "verified_at_meta": "2026-09-08",
-    "oldest_days": 33,
-    "stale_over_45d": [],
-    "last_collect_at": "2026-10-01T09:39:02.965Z",
-    "last_collect_days": 9,
+    "oldest_days": 55,
+    "stale_over_45d": [
+      "seventeen",
+      "atwater",
+      "ryan-miho",
+      "pacific-star",
+      "pacific-63",
+      "pj-midtown",
+      "centrestage",
+      "pj8",
+      "tiara-damansara",
+      "dvogue",
+      "kl-gateway",
+      "pantai-panorama",
+      "south-view",
+      "southlink",
+      "novum",
+      "laurel",
+      "saville",
+      "inwood",
+      "secoya",
+      "avara",
+      "tria-seputeh",
+      "vivo",
+      "southbank",
+      "avantas",
+      "millerz"
+    ],
+    "last_collect_at": "2026-11-01T10:01:39.897Z",
+    "last_collect_days": 0,
     "staging_failed": [
       "atwater",
-      "avantas",
-      "avara"
-    ],
-    "pending_changes": [
+      "avara",
       "centrestage",
       "dvogue",
       "inwood",
@@ -45,11 +68,13 @@
       "secoya",
       "seventeen",
       "south-view",
+      "southbank",
       "southlink",
       "tiara-damansara",
       "tria-seputeh",
       "vivo"
-    ]
+    ],
+    "pending_changes": []
   },
   "crosscheck": {
     "geo": {
@@ -77,12 +102,20 @@
   },
   "alerts": [
     {
+      "level": "warn",
+      "text": "实时信息已 534 小时未更新"
+    },
+    {
       "level": "info",
       "text": "上次刷新有 1 个错误：ibilik page 4"
     },
     {
       "level": "warn",
-      "text": "采集失败：atwater、avantas、avara"
+      "text": "25 个小区的固定信息超过 45 天没复核：seventeen、atwater、ryan-miho、pacific-star、pacific-63、pj-midtown、centrestage、pj8、tiara-damansara、dvogue、kl-gateway、pantai-panorama、south-view、southlink、novum、laurel、saville、inwood、secoya、avara、tria-seputeh、vivo、southbank、avantas、millerz"
+    },
+    {
+      "level": "warn",
+      "text": "采集失败：atwater、avara、centrestage、dvogue、inwood、kl-gateway、laurel、millerz、novum、pacific-63、pacific-star、pantai-panorama、pj-midtown、pj8、ryan-miho、saville、secoya、seventeen、south-view、southbank、southlink、tiara-damansara、tria-seputeh、vivo"
     }
   ],
   "changelog_entries": 123,
