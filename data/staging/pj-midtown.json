@@ -5,22 +5,22 @@
     "final_url": null,
     "site": "iProperty 项目页"
   },
-  "fetched_at": "2026-11-01T09:55:10.533Z",
-  "date_myt": "2026-11-01",
+  "fetched_at": "2026-12-01T20:09:17.898Z",
+  "date_myt": "2026-12-02",
   "status": "fetch_failed",
   "error": "fetch failed",
   "crosscheck": {
-    "at": "2026-11-01T10:02:10.174Z",
+    "at": "2026-12-01T20:16:31.873Z",
     "geo": {
       "status": "agree",
       "with": "OpenStreetMap",
       "value": [
-        3.1136693,
-        101.6406572
+        3.1136259,
+        101.6406925
       ],
-      "distance_m": 24,
-      "display": "PJ Midtown, Jalan Kemajuan, Section 13, Petaling Jaya, Petaling, Selangor, 46200, Malaysia",
-      "osm": "way/881960593",
+      "distance_m": 31,
+      "display": "PJ Midtown, Section 13, Petaling Jaya, Petaling, Selangor, Malaysia",
+      "osm": "way/1246788852",
       "query": "PJ Midtown Petaling Jaya"
     },
     "walk": {
@@ -42,12 +42,12 @@
         {
           "station": "Taman Jaya LRT（KJ20）",
           "straight_m": 1211,
-          "route_m": 2211,
+          "route_m": 2212,
           "route_min": 27
         }
       ],
       "to_universiti": {
-        "route_m": 3799,
+        "route_m": 3787,
         "route_min": 48
       },
       "proposed": {

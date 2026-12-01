@@ -5,12 +5,12 @@
     "final_url": null,
     "site": "iProperty 项目页"
   },
-  "fetched_at": "2026-11-01T09:58:00.269Z",
-  "date_myt": "2026-11-01",
+  "fetched_at": "2026-12-01T20:12:07.620Z",
+  "date_myt": "2026-12-02",
   "status": "fetch_failed",
   "error": "fetch failed",
   "crosscheck": {
-    "at": "2026-11-01T10:02:52.915Z",
+    "at": "2026-12-01T20:17:15.065Z",
     "geo": {
       "status": "near",
       "with": "OpenStreetMap",

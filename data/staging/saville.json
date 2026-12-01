@@ -5,12 +5,12 @@
     "final_url": null,
     "site": "iProperty 项目页"
   },
-  "fetched_at": "2026-11-01T09:59:03.897Z",
-  "date_myt": "2026-11-01",
+  "fetched_at": "2026-12-01T20:13:11.270Z",
+  "date_myt": "2026-12-02",
   "status": "fetch_failed",
   "error": "fetch failed",
   "crosscheck": {
-    "at": "2026-11-01T10:03:08.484Z",
+    "at": "2026-12-01T20:17:31.774Z",
     "geo": {
       "status": "agree",
       "with": "OpenStreetMap",
@@ -42,13 +42,13 @@
         {
           "station": "Universiti LRT（KJ19）",
           "straight_m": 1293,
-          "route_m": 2774,
-          "route_min": 37
+          "route_m": 2791,
+          "route_min": 38
         }
       ],
       "to_universiti": {
-        "route_m": 2774,
-        "route_min": 37
+        "route_m": 2791,
+        "route_min": 38
       },
       "proposed": {
         "nearest": "Pantai Dalam KTM（KD03）",

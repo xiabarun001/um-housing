@@ -5,12 +5,12 @@
     "final_url": null,
     "site": "iProperty 项目页"
   },
-  "fetched_at": "2026-11-01T09:56:14.180Z",
-  "date_myt": "2026-11-01",
+  "fetched_at": "2026-12-01T20:10:21.527Z",
+  "date_myt": "2026-12-02",
   "status": "fetch_failed",
   "error": "fetch failed",
   "crosscheck": {
-    "at": "2026-11-01T10:02:28.089Z",
+    "at": "2026-12-01T20:16:49.482Z",
     "geo": {
       "status": "agree",
       "with": "OpenStreetMap",
@@ -47,8 +47,8 @@
         }
       ],
       "to_universiti": {
-        "route_m": 4418,
-        "route_min": 57
+        "route_m": 4406,
+        "route_min": 56
       },
       "proposed": {
         "nearest": "Phileo Damansara MRT（KG12）",

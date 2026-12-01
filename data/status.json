@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-01T10:03:49.908Z",
-  "generated_myt": "2026-11-01 18:03",
+  "generated_at": "2026-12-01T20:18:13.793Z",
+  "generated_myt": "2026-12-02 04:18",
   "condos": 25,
   "regions": 3,
   "market": {
     "updated_myt": "2026-10-10 11:50",
-    "age_hours": 534,
+    "age_hours": 1264,
     "condos_with_price": 25,
     "last_run_ok": false,
     "last_run_errors": 1,
@@ -18,7 +18,7 @@
   },
   "profile": {
     "verified_at_meta": "2026-09-08",
-    "oldest_days": 55,
+    "oldest_days": 85,
     "stale_over_45d": [
       "seventeen",
       "atwater",
@@ -46,10 +46,11 @@
       "avantas",
       "millerz"
     ],
-    "last_collect_at": "2026-11-01T10:01:39.897Z",
+    "last_collect_at": "2026-12-01T20:16:00.911Z",
     "last_collect_days": 0,
     "staging_failed": [
       "atwater",
+      "avantas",
       "avara",
       "centrestage",
       "dvogue",
@@ -103,7 +104,7 @@
   "alerts": [
     {
       "level": "warn",
-      "text": "实时信息已 534 小时未更新"
+      "text": "实时信息已 1264 小时未更新"
     },
     {
       "level": "info",
@@ -115,7 +116,7 @@
     },
     {
       "level": "warn",
-      "text": "采集失败：atwater、avara、centrestage、dvogue、inwood、kl-gateway、laurel、millerz、novum、pacific-63、pacific-star、pantai-panorama、pj-midtown、pj8、ryan-miho、saville、secoya、seventeen、south-view、southbank、southlink、tiara-damansara、tria-seputeh、vivo"
+      "text": "采集失败：atwater、avantas、avara、centrestage、dvogue、inwood、kl-gateway、laurel、millerz、novum、pacific-63、pacific-star、pantai-panorama、pj-midtown、pj8、ryan-miho、saville、secoya、seventeen、south-view、southbank、southlink、tiara-damansara、tria-seputeh、vivo"
     }
   ],
   "changelog_entries": 123,

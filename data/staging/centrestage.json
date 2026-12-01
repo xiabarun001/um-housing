@@ -5,12 +5,12 @@
     "final_url": null,
     "site": "iProperty 项目页"
   },
-  "fetched_at": "2026-11-01T09:55:31.737Z",
-  "date_myt": "2026-11-01",
+  "fetched_at": "2026-12-01T20:09:39.127Z",
+  "date_myt": "2026-12-02",
   "status": "fetch_failed",
   "error": "fetch failed",
   "crosscheck": {
-    "at": "2026-11-01T10:02:15.561Z",
+    "at": "2026-12-01T20:16:36.753Z",
     "geo": {
       "status": "agree",
       "with": "OpenStreetMap",
@@ -47,8 +47,8 @@
         }
       ],
       "to_universiti": {
-        "route_m": 3596,
-        "route_min": 47
+        "route_m": 3710,
+        "route_min": 48
       },
       "proposed": {
         "nearest": "Asia Jaya LRT（KJ21）",
